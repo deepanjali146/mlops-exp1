@@ -47,4 +47,4 @@ def test_model_meets_accuracy_threshold():
     )
 
     score = accuracy_score(y_test, model.predict(X_test))
-    assert score >= 0.80
+    assert score >= 1.01
